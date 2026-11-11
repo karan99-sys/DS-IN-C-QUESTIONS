@@ -22,24 +22,7 @@ void insertB(int value)
     newnode->next=head;
     head=newnode;
 }
-void insertL(int value)
-{
-    struct node *newnode,*temp;
-    newnode=(struct node*)malloc(sizeof(struct node));
-    newnode->data=value;
-    newnode->next=NULL;
-    if(head==NULL)
-    {
-        head=newnode;
-        return;
-    }
-    temp=head;
-    while(temp->next!=NULL)
-    {
-        temp=temp->next;
-    }
-    temp->next=newnode;    
-}
+
 void deleteb()
 {
     struct node *newnode,*temp;
