@@ -27,8 +27,8 @@ void create(struct node **head,int value)
         return;
     }
     newnode->data=value;
-    newnode->next=*head;
-    *head=newnode;
+    newnode->next=NULL;
+    return newnode;
 }
 void insertF(struct node **head,int value)
 {
